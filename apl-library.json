@@ -1,0 +1,20 @@
+{
+  "name": "cot_reports",
+  "package": "cot-reports",
+  "version": "1.0.0",
+  "title": "مكتبة cot_reports للغة APL",
+  "description": "مكتبة cot_reports للغة APL. كلمات عربية للغة APL تلف حزمة cot_reports.",
+  "entry": "cot_reports_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cot-reports"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cot_reports"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cot_reports"
+}
