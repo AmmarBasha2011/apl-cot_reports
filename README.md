@@ -1,3 +1,5 @@
+Last updated: 2026-12-18
+
 # مكتبة cot_reports للغة APL
 
 مكتبة cot_reports للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cot_reports`.
